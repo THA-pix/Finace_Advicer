@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": 1782840568877,
+      "name": "Tharani G",
+      "email": "tharanig935@gmail.com",
+      "phone": "9360729200",
+      "password": "$2b$10$7wt3NugcW/l2BCXlIX0S5uTAJJ5vgkv5ns7.Z51NvQFVcGg1OItIe",
+      "role": "User",
+      "createdAt": "2026-06-30T17:29:28.903Z"
+    }
+  ]
+}
